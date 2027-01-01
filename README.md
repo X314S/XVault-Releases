@@ -1,5 +1,7 @@
 # XVault Releases
 
+![XVault Windows workspace](XVault.jpg)
+
 [English](#english) · [فارسی](#persian) · [Latest release / آخرین نسخه](https://github.com/X314S/XVault-Releases/releases/latest)
 
 <a id="english"></a>
