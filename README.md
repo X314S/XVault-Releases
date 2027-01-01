@@ -1,5 +1,10 @@
 # XVault Releases
 
+[![Release](https://img.shields.io/github/v/release/X314S/XVault-Releases?label=release&color=brightgreen)](https://github.com/X314S/XVault-Releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/X314S/XVault-Releases/total?label=downloads&color=blue)](https://github.com/X314S/XVault-Releases/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-blue)](https://github.com/X314S/XVault-Releases/releases/latest)
+[![Status](https://img.shields.io/badge/status-active-brightgreen)](https://github.com/X314S/XVault-Releases)
+
 ![XVault Windows workspace](XVault.jpg)
 
 [English](#english) · [فارسی](#persian) · [Latest release / آخرین نسخه](https://github.com/X314S/XVault-Releases/releases/latest)
